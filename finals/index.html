@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=,, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-card">
+        <div class="card-header">
+            <h2>Edit Personal Details</h2>
+            <a href="comment.html" class="comment-link">Comments?</a>
+        </div>
+
+ 
+
+        <form id="personalform">
+        <div class="top-grid">
+                <div class="input-col">
+                    <div class="input-group">
+                    <label>Full Name<span class="badge">Required</span></label>
+                    <input type="text" id="FullName" placeholder="Surname First" required>
+                </div>
+                <div class="input-group">
+                    <label>Description<span class="badge">Required</span></label>
+                    <input type="text" id="Description" placeholder="Description" required>
+                </div>
+            </div>
+
+
+            <div class="avatar-upload">
+                <div class="avatar-circle" id="avatarpreview">
+                    <span style="font-size: medium;">1x1</span>
+                </div>
+                <label for="photoinput" class="edit-icon">C</label>
+                <input type="file" id="photoinput" required accept="image/*" hidden>
+            </div>
+        </div>
+
+            <div class="two-col">
+                <div class="input-group">
+                    <label>Email<span class="badge">Required</span></label>
+                    <input type="Email" id="email" placeholder="Resumake@gmail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Phone<span class="badge">Required</span></label>
+                    <input type="tel" id="phone" placeholder="0987654321" required>
+                </div>
+            </div>
+             <div class="input-group">
+                    <label>Address<span class="badge">Required</span></label>
+                    <input type="text" id="address" placeholder="Full Address" required>
+                </div>    
+            
+            <div id="dynamicFields"></div>
+
+      
+<div class="scroll-bar">
+    <h3>Personal Information</h3>
+            
+    <div id="dob-container" class="input-container" hidden>
+        <label>Date of Birth</label>
+
+        <div class="date-scroll">
+            <select id="month">
+                <option value="">Month</option>
+                <option>January</option>
+                <option>February</option>
+                <option>March</option>
+                <option>April</option>
+                <option>May</option>
+                <option>June</option>
+                <option>July</option>
+                <option>August</option>
+                <option>September</option>
+                <option>October</option>
+                <option>November</option>
+                <option>December</option>
+            </select>
+
+            <select id="day">
+                <option value="">Day</option>
+            </select>
+
+            <select id="year">
+                <option value="">Year</option>
+
+            </select>
+        </div>
+    </div>
+
+    
+    <div id="gender-container" class="input-container" hidden>
+    <label>Gender</label>
+
+    <select id="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+        <option value="Prefer not to say">Prefer not to say</option>
+    </select>
+</div>
+    
+    <div id="nationality-container" class="input-container" hidden>
+        <label>Nationality</label>
+
+        <select id="nationality">
+            <option value="">Select Nationality</option>
+        </select>
+    </div>
+
+    
+    <div id="civil-container" class="input-container" hidden>
+        <label>Civil Status</label>
+
+        <select id="civil">
+            <option value="">Select Civil Status</option>
+            <option>Single</option>
+            <option>Married</option>
+            <option>Widowed</option>
+            <option>Divorced</option>
+            <option>Separated</option>
+            <option>Annulled</option>
+        </select>
+    </div>
+
+</div>
+
+
+            <div class="section">
+                <h3>Educational Background</h3>
+                <div class="pill-container">
+                    <button type="button" class="pill" data-field="Elementary">+ Elementary</button>
+                    <button type="button" class="pill" data-field="High School">+ High School</button>
+                    <button type="button" class="pill" data-field="Senior High School">+ Senior High School</button>
+                    <button type="button" class="pill" data-field="College">+ College</button>
+
+                </div>
+            </div>
+
+<div class="section">
+        <h3>Skills<span class="badge">required</span></h3>
+        <div class="pill-container">
+          <button type="button" class="pill" data-field="Skill 1">1</button>
+          <button type="button" class="pill" data-field="Skill 2">2</button>
+          <button type="button" class="pill" data-field="Skill 3">3</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Job Experience<span class="badge">optional</span></h3>
+        <div class="pill-container">
+          <button type="button" class="pill" data-field="Job Experience 1">1</button>
+          <button type="button" class="pill" data-field="Job Experience 2">2</button>
+          <button type="button" class="pill" data-field="Job Experience 3">3</button>
+          <button type="button" class="pill" data-field="Job Experience 4">4</button>
+        </div>
+      </div>
+
+             <div class="form-footer"></div>
+            <button type="submit" class="submit-btn">Submit</button>
+
+                </div>
+            </div>
+        </form>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+
+
+
+</body>
+</html>
